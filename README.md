@@ -94,4 +94,4 @@ To report a problem or suggest an improvement, open an issue in the [Rock AI Git
 
 ---
 
-**Rock AI 1.0 — Your ideas, your workspace, your AI.**
+**Rock AI 1.0.0 — Your ideas, your workspace, your AI.**
